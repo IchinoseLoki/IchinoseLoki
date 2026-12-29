@@ -10,4 +10,7 @@ I like making complex systems easier to see. My projects range from finding the 
 <a href="https://github.com/IchinoseLoki/yoru"><img src="./yoru.svg" alt="Yoru — Design a landscape and save it as an SVG" width="49%"></a>
 <a href="https://github.com/IchinoseLoki/anilens"><img src="./anilens.svg" alt="AniLens — Explore anime ratings and watch history locally" width="49%"></a>
 
+<a href="https://github.com/IchinoseLoki/koi"><img src="./koi.svg" alt="Koi — Step through a programming language written in Java" width="49%"></a>
+<a href="https://github.com/IchinoseLoki/umbra"><img src="./umbra.svg" alt="Umbra — Render a neon eclipse with a C++ ray tracer" width="49%"></a>
+
 I made the banner above with [Yoru](https://github.com/IchinoseLoki/yoru). Try the `loki` seed and the Wisteria palette to recreate it.
