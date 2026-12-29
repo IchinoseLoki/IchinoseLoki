@@ -1,1 +1,1 @@
-<a href="https://github.com/IchinoseLoki/yoru"><img src="./nightfall.svg" alt="Moonlight over a mountain lake, drawn by Yoru" width="100%"></a>
+<img src="./banner.svg" alt="Black-and-white manga close-up of a pair of eyes" width="100%">
